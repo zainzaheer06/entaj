@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /b \"c:\\\\Users\\\\mzain\\\\Python-projects\\\\Commercial\\\\entaj\\\\dashboard\\\\src\\\\components\")"
+    ]
+  }
+}
